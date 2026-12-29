@@ -1,0 +1,44 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Anna",
+      "nick": "anna12345",
+      "avatar": "https://t3.ftcdn.net/jpg/20/47/79/64/360_F_2047796492_T28Uu4PKe0Fl3A5nnTe8BAUl1f9HSiYM.jpg",
+      "email": "anna@gmail.com",
+      "address": {
+        "house": 123,
+        "street": "Abay st.",
+        "city": "Almaty"
+      }
+    },
+    {
+      "name": "Бекдана",
+      "nick": "bekdana5432",
+      "avatar": "https://d2zp5xs5cp8zlg.cloudfront.net/image-79322-800.jpg",
+      "email": "bekdana@example.com",
+      "address": {
+        "house": "23",
+        "street": "Abay",
+        "city": "Astana"
+      },
+      "id": "2I6P-Mnz0vE"
+    }
+  ],
+  "posts": [
+    {
+      "id": "1",
+      "title": "Пишем код вместе",
+      "desc": "Приложение на React за 3 часа",
+      "userId": 1
+    }
+  ],
+  "comments": [
+    {
+      "id": "1",
+      "text": "Спасибо! Все получилось!",
+      "userId": 1
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
