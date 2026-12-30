@@ -48,8 +48,7 @@ export default function UserProfile() {
             <h1>Профиль пользователя</h1>
             <div className="flex gap-4 p-4">
                 <div className="w-40 h-40">
-                    <img src={user.avatar} alt={`${user.nick}-avatar`} className="object-cover" />
-
+                    <img src={user.avatar} alt={`${user.nick}-avatar`} className="object-cover w-full h-full" />
                 </div>
                 <div className="flex flex-col gap-2">
                     <h2>{user.name}</h2>

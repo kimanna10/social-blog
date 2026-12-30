@@ -1,7 +1,7 @@
 {
   "users": [
     {
-      "id": "1",
+      "id": 1,
       "name": "Anna",
       "nick": "anna12345",
       "avatar": "https://t3.ftcdn.net/jpg/20/47/79/64/360_F_2047796492_T28Uu4PKe0Fl3A5nnTe8BAUl1f9HSiYM.jpg",
@@ -22,22 +22,79 @@
         "street": "Abay",
         "city": "Astana"
       },
-      "id": "2I6P-Mnz0vE"
+      "id": 2
+    },
+    {
+      "name": "Азамат",
+      "nick": "azamat",
+      "avatar": "https://cdn.britannica.com/70/234870-050-D4D024BB/Orange-colored-cat-yawns-displaying-teeth.jpg",
+      "email": "azamat@gmail.com",
+      "address": {
+        "house": "123",
+        "street": "Dostyk st.",
+        "city": "Almaty"
+      },
+      "id": 3
+    },
+    {
+      "name": "Абилмансур",
+      "nick": "abilmansur123",
+      "avatar": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9iNG8n8qtW0xy6qpdD9ia3jFjBcI_zksHdKw3USZRocebqAHnESOzia4&s=10",
+      "email": "abilmansur123@mail.com",
+      "address": {
+        "house": "12",
+        "street": "Satpayev st.",
+        "city": "Almaty"
+      },
+      "id": 4
+    },
+    {
+      "name": "Жанторе",
+      "nick": "zhantore",
+      "avatar": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSP7jGoZKBsZDAm0E4y5_cgDIBdK0q03Tl_Sq-lpUk1xSr-k_PmJ6gAIBE&s=10",
+      "email": "zhantore@mail.com",
+      "address": {
+        "house": "22",
+        "street": "Abay st.",
+        "city": "Almaty"
+      },
+      "id": 5
     }
   ],
   "posts": [
     {
-      "id": "1",
+      "id": 1,
       "title": "Пишем код вместе",
       "desc": "Приложение на React за 3 часа",
+      "img": "https://funnyfuzzy.com/cdn/shop/articles/Most_Aggressive_Dog_Breeds.png?v=1783323669",
+      "userId": 1
+    },
+    {
+      "id": 2,
+      "title": "Урок по React JS",
+      "desc": "Лекция по React JS. Основы",
+      "img": "https://www.guidedogs.org.uk/api/media/v3/assets/blt437ba089a41efe14/bltebdb7658d31cf031/68f77e00d1d5e9187e9b81d1/Golden_puppy_sitting.jpg?format=webp&width=3840&quality=75",
       "userId": 1
     }
   ],
   "comments": [
     {
-      "id": "1",
+      "id": 1,
       "text": "Спасибо! Все получилось!",
-      "userId": 1
+      "userId": 1,
+      "postId": 1
+    },
+    {
+      "id": 2,
+      "text": "Спасибо! ",
+      "userId": 2,
+      "postId": 2
+    },
+    {
+      "id": 3,
+      "text": "У меня получилось напсиать код!",
+      "userId": 3,
+      "postId": 2
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

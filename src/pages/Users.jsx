@@ -33,7 +33,9 @@ export default function Users() {
         <div className="flex flex-col gap-2">
             {users.map((user) => (
                 <Link className="flex border p-4 gap-3 items-center" to={`/users/${user.id}`} key={user.id}>
-                    <img src={user.avatar} alt={`${user.nick}-avatar`} className="w-10 h-10" />
+                    <div className="w-10 h-10">
+                        <img src={user.avatar} alt={`${user.nick}-avatar`} className="object-cover w-full h-full object-center" />
+                    </div>
                     <h2>@{user.nick}</h2>
                 </Link>
             ))}

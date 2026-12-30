@@ -20,7 +20,13 @@ export async function updateUser(id, userData) {
 
 // POST
 export const createUser = async (data) => {
-  const response = await api.post("/users", data);
+  const users = await getUsers();
+  const newId = Math.max(...users.map((user) => Number(user.id)), 0) + 1;
+  console.log(newId);
+  const response = await api.post("/users", {
+    ...data,
+    id: newId,
+  });
   return response.data;
 };
 
